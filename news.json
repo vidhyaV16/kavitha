@@ -1,117 +1,277 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-30",
  "items": [
   {
-   "k": [
-    "இந்தியா",
-    "India"
-   ],
-   "t": [
-    "லடாக் பனிச்சரிவு: 63 பேர் மீட்பு",
-    "Ladakh avalanches: 63 people rescued"
-   ],
-   "x": [
-    "லடாக்கின் மினாமார்க், திராஸ் பகுதியில் சனிக்கிழமை பனிச்சரிவுகள் ஏற்பட்டன. 63 பேர் பத்திரமாக மீட்கப்பட்டனர்; சிலர் உயிரிழந்தனர். மீட்புப் பணிகள் தொடர்கின்றன.",
-    "Avalanches struck the Minamarg and Drass area of Ladakh on Saturday. Sixty-three people were rescued, but some lives were lost. Rescue work is continuing."
-   ],
-   "s": "ANI",
-   "u": "https://www.aninews.in/news/national/general-news/multiple-avalanche-incidents-at-minamarg-drass-63-people-rescued-two-bodies-recovered-multi-agency-rescue-and-relief-operations-continue20261227011151/"
-  },
-  {
+   "l": 0,
    "k": [
     "தமிழ்நாடு",
     "Tamil Nadu"
    ],
    "t": [
-    "ஜல்லிக்கட்டுக்குப் புதிய விதிகள்",
-    "New Jallikattu rules"
+    "டேங்கர் லாரி மூலம்.. வயலுக்கு தண்ணீர் பாய்ச்சும் விவசாயிகள்! நிவாரணம் கைக்கு வருவது எப்போது?",
+    "டேங்கர் லாரி மூலம்.. வயலுக்கு தண்ணீர் பாய்ச்சும் விவசாயிகள்! நிவாரணம் கைக்கு வருவது எப்போது?"
    ],
    "x": [
-    "2027 ஜல்லிக்கட்டுப் போட்டிகளுக்கான விதிமுறைகளைத் தமிழக அரசு வெளியிட்டுள்ளது. நடத்துபவர்கள் 30 நாள் முன்பே இணையத்தில் விண்ணப்பிக்க வேண்டும். மருத்துவர்கள் தகுதிச் சான்று அளித்த காளைகள் மட்டுமே பங்கேற்கலாம்.",
-    "The Tamil Nadu government has issued rules for Jallikattu in 2027. Organisers must apply online at least 30 days ahead. Only bulls certified fit by veterinarians may take part."
+    "முழுச் செய்தியை ஒன்இந்தியா தமிழ் தளத்தில் படிக்கலாம்.",
+    "Read the full story on ஒன்இந்தியா தமிழ்."
    ],
-   "s": "மாலைமலர்",
-   "u": "https://www.maalaimalar.com/news/tamilnadu/jallikattu-protocol-government-directive-to-district-collectors"
+   "s": "ஒன்இந்தியா தமிழ்",
+   "u": "https://tamil.oneindia.com/news/tamilnadu/mayiladuthurai-farmers-spend-extra-on-tanker-water-to-save-crops-amid-delta-drought-ask-when-govt-r-857515.html"
   },
   {
+   "l": 0,
+   "k": [
+    "இந்தியா",
+    "India"
+   ],
+   "t": [
+    "மகர விளக்கு கால பூஜைகளுக்காக சபரிமலை நடை திறப்பு.. முன்பதிவு செய்தவர்களுக்கு மட்டுமே அனுமதி",
+    "மகர விளக்கு கால பூஜைகளுக்காக சபரிமலை நடை திறப்பு.. முன்பதிவு செய்தவர்களுக்கு மட்டுமே அனுமதி"
+   ],
+   "x": [
+    "முழுச் செய்தியை ஒன்இந்தியா தமிழ் தளத்தில் படிக்கலாம்.",
+    "Read the full story on ஒன்இந்தியா தமிழ்."
+   ],
+   "s": "ஒன்இந்தியா தமிழ்",
+   "u": "https://tamil.oneindia.com/news/india/sabarimala-temple-opens-today-for-makaravilakku-season-only-pre-booked-pilgrims-allowed-857333.html"
+  },
+  {
+   "l": 0,
+   "k": [
+    "செய்தி",
+    "News"
+   ],
+   "t": [
+    "மதுரை மத்திய சிறையில் கைதிகள் போராட்டத்தில் இருவர் காயம்",
+    "மதுரை மத்திய சிறையில் கைதிகள் போராட்டத்தில் இருவர் காயம்"
+   ],
+   "x": [
+    "முழுச் செய்தியை BBC தமிழ் தளத்தில் படிக்கலாம்.",
+    "Read the full story on BBC தமிழ்."
+   ],
+   "s": "BBC தமிழ்",
+   "u": "https://www.bbc.com/tamil/articles/c69qqwve1prno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "l": 0,
    "k": [
     "விளையாட்டு",
     "Sports"
    ],
    "t": [
-    "பெண்கள் டி20: இந்தியா வெற்றி",
-    "Women’s T20: India win"
+    "ஜெய்ஸ்வாலுக்கு அநீதியை இழைக்காதீர்கள்.. ஒருநாள் அணிக்குள் கொண்டு வாங்க.. இந்திய ஜாம்பவான் குரல்!",
+    "ஜெய்ஸ்வாலுக்கு அநீதியை இழைக்காதீர்கள்.. ஒருநாள் அணிக்குள் கொண்டு வாங்க.. இந்திய ஜாம்பவான் குரல்!"
    ],
    "x": [
-    "பெனோனியில் நடந்த முதல் டி20 போட்டியில், இந்தியப் பெண்கள் அணி தென்னாப்பிரிக்காவை ஐந்து விக்கெட் வித்தியாசத்தில் வென்றது. ஷஃபாலி வர்மா ஆட்டமிழக்காமல் 61 ரன்கள் எடுத்தார். இரண்டாவது போட்டி செவ்வாய்க்கிழமை நடக்கிறது.",
-    "India’s women beat South Africa by five wickets in the first T20 at Benoni. Shafali Verma made 61 not out. The second match is on Tuesday."
+    "முழுச் செய்தியை ஒன்இந்தியா தமிழ் தளத்தில் படிக்கலாம்.",
+    "Read the full story on ஒன்இந்தியா தமிழ்."
    ],
-   "s": "Deccan Chronicle",
-   "u": "https://www.deccanchronicle.com/sports/shafalis-unbeaten-61-anchors-indias-five-wicket-win-over-south-africa-in-first-womens-t20i-2017737"
+   "s": "ஒன்இந்தியா தமிழ்",
+   "u": "https://tamil.oneindia.com/news/sports/cricket/if-yashasvi-jaiswal-is-not-selected-for-world-cup-its-a-injustice-to-him-says-dilip-vengsarkar-857563.html"
   },
   {
+   "l": 0,
    "k": [
-    "நிகழ்ச்சி",
-    "Event"
+    "செய்தி",
+    "News"
    ],
    "t": [
-    "கலாக்ஷேத்ரா விழா இன்று நிறைவு",
-    "Kalakshetra festival ends today"
+    "விராட் கோலி மீதான ரசிகர்களின் அன்பு எப்போது அத்துமீறலாக மாறுகிறது?",
+    "விராட் கோலி மீதான ரசிகர்களின் அன்பு எப்போது அத்துமீறலாக மாறுகிறது?"
    ],
    "x": [
-    "சென்னை கலாக்ஷேத்ராவின் 73-வது ஆண்டுக் கலை விழா டிசம்பர் 18-இல் தொடங்கியது. இன்று அதன் கடைசி நாள். புறப்படும் முன் நிகழ்ச்சி நேரத்தை உறுதி செய்யுங்கள்.",
-    "Kalakshetra’s 73rd Annual Art Festival in Chennai began on 18 December. Today is its last day. Please check the programme time before you leave."
+    "முழுச் செய்தியை BBC தமிழ் தளத்தில் படிக்கலாம்.",
+    "Read the full story on BBC தமிழ்."
    ],
-   "s": "Indian Heritage",
-   "u": "https://www.indian-heritage.org/musicseason/sch.html"
+   "s": "BBC தமிழ்",
+   "u": "https://www.bbc.com/tamil/articles/c6999n98ydv2o?at_medium=RSS&at_campaign=rss"
   },
   {
+   "l": 0,
    "k": [
-    "முதலமைச்சர்",
-    "Chief Minister"
+    "விளையாட்டு",
+    "Sports"
    ],
    "t": [
-    "மேகதாது: நாளை அனைத்துக் கட்சிக் கூட்டம்",
-    "Mekedatu: all-party meeting tomorrow"
+    "கம்பீருடன் இணையும் சிஎஸ்கே டீம் உறுப்பினர்.. 18 ஆண்டுகள் தோனி படையில் இருந்தவர்! யார் இந்த சிம்செக்",
+    "கம்பீருடன் இணையும் சிஎஸ்கே டீம் உறுப்பினர்.. 18 ஆண்டுகள் தோனி படையில் இருந்தவர்! யார் இந்த சிம்செக்"
    ],
    "x": [
-    "மேகதாது அணைத் திட்டம் குறித்துப் பேச, முதல்வர் விஜய் அனைத்துக் கட்சிக் கூட்டத்தை அழைத்துள்ளார். இந்தக் கூட்டம் நாளை, டிசம்பர் 28, காலை 11 மணிக்குச் சென்னை கலைவாணர் அரங்கத்தில் நடைபெற உள்ளது. தி.மு.க.வும் பங்கேற்கும் என்று அதன் தலைவர் மு.க. ஸ்டாலின் கூறியுள்ளார்.",
-    "Chief Minister Vijay has called an all-party meeting on the proposed Mekedatu dam. It is due tomorrow, 28 December, at 11 am at Kalaivanar Arangam in Chennai. DMK president M.K. Stalin has said his party will attend."
+    "முழுச் செய்தியை ஒன்இந்தியா தமிழ் தளத்தில் படிக்கலாம்.",
+    "Read the full story on ஒன்இந்தியா தமிழ்."
    ],
-   "s": "DT Next",
-   "u": "https://www.dtnext.in/news/tamilnadu/mekedatu-dam-issue-cm-vijay-calls-all-party-meet-hours-after-dmks-move"
+   "s": "ஒன்இந்தியா தமிழ்",
+   "u": "https://tamil.oneindia.com/news/sports/cricket/bcci-appoints-tommy-simsek-as-india-cricket-team-head-physiotherapist-after-18-years-with-csk-857545.html"
   },
   {
+   "l": 0,
    "k": [
-    "பிரதமர்",
-    "Prime Minister"
+    "உலகம்",
+    "World"
    ],
    "t": [
-    "தலைமைச் செயலாளர்கள் மாநாடு நிறைவு நாள்",
-    "Chief Secretaries’ meet: final day"
+    "பாகிஸ்தான், இலங்கை உட்பட இந்தியாவின் 4 அண்டை நாடுகளில் ராணுவ தளம் அமைக்க சீனா முடிவு- பென்டகன்",
+    "பாகிஸ்தான், இலங்கை உட்பட இந்தியாவின் 4 அண்டை நாடுகளில் ராணுவ தளம் அமைக்க சீனா முடிவு- பென்டகன்"
    ],
    "x": [
-    "டெல்லியில் தலைமைச் செயலாளர்களின் இரண்டு நாள் தேசிய மாநாடு பிரதமர் மோடி தலைமையில் சனிக்கிழமை தொடங்கியது. சிறு தொழில்களின் ஏற்றுமதி, தொழில்நுட்பம், உள்கட்டமைப்பு ஆகியவை பேசப்படும் தலைப்புகள். மாநாடு இன்று நிறைவடைகிறது.",
-    "A two-day national conference of Chief Secretaries, chaired by PM Modi, began in Delhi on Saturday. Small-business exports, technology and infrastructure are on the agenda. It ends today."
+    "முழுச் செய்தியை ஒன்இந்தியா தமிழ் தளத்தில் படிக்கலாம்.",
+    "Read the full story on ஒன்இந்தியா தமிழ்."
    ],
-   "s": "Deccan Chronicle",
-   "u": "https://www.deccanchronicle.com/nation/modi-chairs-chief-secretaries-meet-focus-on-ftas-growth-and-governance-2017709"
+   "s": "ஒன்இந்தியா தமிழ்",
+   "u": "https://tamil.oneindia.com/news/international/china-explored-military-bases-in-pakistan-sri-lanka-myanmar-and-bangladesh-over-past-10-years-857541.html"
   },
   {
+   "l": 0,
+   "k": [
+    "செய்தி",
+    "News"
+   ],
+   "t": [
+    "திருப்பதியில் திருப்தியான தரிசனம் கிடைக்காததற்கு 'ஒரே வாசல்' தான் காரணமா? - 'நேத்ர துவாரங்கள் திட்டம்' என்ன ஆனது?",
+    "திருப்பதியில் திருப்தியான தரிசனம் கிடைக்காததற்கு 'ஒரே வாசல்' தான் காரணமா? - 'நேத்ர துவாரங்கள் திட்டம்' என்ன ஆனது?"
+   ],
+   "x": [
+    "முழுச் செய்தியை BBC தமிழ் தளத்தில் படிக்கலாம்.",
+    "Read the full story on BBC தமிழ்."
+   ],
+   "s": "BBC தமிழ்",
+   "u": "https://www.bbc.com/tamil/articles/cvn004dx7w8no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "l": 1,
+   "k": [
+    "இந்தியா",
+    "India"
+   ],
+   "t": [
+    "UP Polls 2027: Congress-SP Alliance Faces Hurdles As Akhilesh Yadav Offers 43 Seats, Rahul Gandhi Expecting 70",
+    "UP Polls 2027: Congress-SP Alliance Faces Hurdles As Akhilesh Yadav Offers 43 Seats, Rahul Gandhi Expecting 70"
+   ],
+   "x": [
+    "முழுச் செய்தியை Oneindia தளத்தில் படிக்கலாம்.",
+    "Read the full story on Oneindia."
+   ],
+   "s": "Oneindia",
+   "u": "https://www.oneindia.com/india/up-polls-2027-congress-sp-alliance-faces-hurdles-as-akhilesh-yadav-offers-43-seats-rahul-wants-70-8304523.html"
+  },
+  {
+   "l": 1,
+   "k": [
+    "இந்தியா",
+    "India"
+   ],
+   "t": [
+    "Adani Group Rejects Congress' Allegation Of 1.5 Lakh Acres Of Adivasi Land Being Gifted To It, Calls Claims Misleading",
+    "Adani Group Rejects Congress' Allegation Of 1.5 Lakh Acres Of Adivasi Land Being Gifted To It, Calls Claims Misleading"
+   ],
+   "x": [
+    "முழுச் செய்தியை Oneindia தளத்தில் படிக்கலாம்.",
+    "Read the full story on Oneindia."
+   ],
+   "s": "Oneindia",
+   "u": "https://www.oneindia.com/india/adani-group-rejects-congress-claims-on-adivasi-land-acres-012-8304495.html"
+  },
+  {
+   "l": 1,
+   "k": [
+    "இந்தியா",
+    "India"
+   ],
+   "t": [
+    "JNU Student Death: 'He Had No Enmity With Anyone,' Says Ravi Teja's Brother As Family Rushes To Delhi",
+    "JNU Student Death: 'He Had No Enmity With Anyone,' Says Ravi Teja's Brother As Family Rushes To Delhi"
+   ],
+   "x": [
+    "முழுச் செய்தியை Oneindia தளத்தில் படிக்கலாம்.",
+    "Read the full story on Oneindia."
+   ],
+   "s": "Oneindia",
+   "u": "https://www.oneindia.com/india/jnu-student-death-he-had-no-enmity-with-anyone-says-ravi-teja-brother-as-family-rushes-to-delhi-8304461.html"
+  },
+  {
+   "l": 1,
+   "k": [
+    "உலகம்",
+    "World"
+   ],
+   "t": [
+    "Pentagon Flags China's Military Expansion Plans Around India, Names Pakistan, Bangladesh, Myanmar & Sri Lanka",
+    "Pentagon Flags China's Military Expansion Plans Around India, Names Pakistan, Bangladesh, Myanmar & Sri Lanka"
+   ],
+   "x": [
+    "முழுச் செய்தியை Oneindia தளத்தில் படிக்கலாம்.",
+    "Read the full story on Oneindia."
+   ],
+   "s": "Oneindia",
+   "u": "https://www.oneindia.com/international/pentagon-flags-chinas-military-expansion-plans-around-india-names-pakistan-bangladesh-myanmar-8304389.html"
+  },
+  {
+   "l": 1,
+   "k": [
+    "செய்தி",
+    "News"
+   ],
+   "t": [
+    "Suspecting Husband's Affair, Woman Uses 11-Year-Old Boy To Drown Neighbour's 2-Year-Old Son",
+    "Suspecting Husband's Affair, Woman Uses 11-Year-Old Boy To Drown Neighbour's 2-Year-Old Son"
+   ],
+   "x": [
+    "முழுச் செய்தியை Oneindia தளத்தில் படிக்கலாம்.",
+    "Read the full story on Oneindia."
+   ],
+   "s": "Oneindia",
+   "u": "https://www.oneindia.com/hyderabad/suspecting-husband-affair-woman-uses-11-year-old-boy-to-drown-neighbours-2-year-old-son-8304281.html"
+  },
+  {
+   "l": 1,
+   "k": [
+    "செய்தி",
+    "News"
+   ],
+   "t": [
+    "'Totally Dumb And Wrong': Meta AI Chief Alexandr Wang Apologises Over Offensive Human Intelligence Remark",
+    "'Totally Dumb And Wrong': Meta AI Chief Alexandr Wang Apologises Over Offensive Human Intelligence Remark"
+   ],
+   "x": [
+    "முழுச் செய்தியை Oneindia தளத்தில் படிக்கலாம்.",
+    "Read the full story on Oneindia."
+   ],
+   "s": "Oneindia",
+   "u": "https://www.oneindia.com/technology/totally-dumb-and-wrong-meta-ai-chief-alexandr-wang-apologises-over-offensive-human-intelligence-8304093.html"
+  },
+  {
+   "l": 1,
    "k": [
     "சினிமா",
     "Cinema"
    ],
    "t": [
-    "இளையராஜா இசையில் சிம்ரன் படம்",
-    "Simran film with Ilaiyaraaja’s music"
+    "Arijit Singh Ditches Car For Scooty To Reach Goa Concert Amid Heavy Traffic, Video Goes Viral",
+    "Arijit Singh Ditches Car For Scooty To Reach Goa Concert Amid Heavy Traffic, Video Goes Viral"
    ],
    "x": [
-    "நடிகை சிம்ரன் ‘மேரி அண்ட் சன்ஸ்’ என்ற படத்தில் நடிக்கிறார். இளையராஜா இசையமைக்கிறார்; லோகேஷ் குமார் இயக்குகிறார். இந்தத் தகவலைத் தினமலர் சினிமா வெளியிட்டுள்ளது.",
-    "Actor Simran stars in a film called ‘Mary and Sons’. Ilaiyaraaja is composing the music and Lokesh Kumar is directing, Dinamalar Cinema reports."
+    "முழுச் செய்தியை Oneindia தளத்தில் படிக்கலாம்.",
+    "Read the full story on Oneindia."
    ],
-   "s": "தினமலர் சினிமா",
-   "u": "https://cinema.dinamalar.com/news/kollywood/mary-and-sons-starring-simran-with-music-by-ilaiyaraaja/143055"
+   "s": "Oneindia",
+   "u": "https://www.oneindia.com/entertainment/arijit-singh-ditches-car-for-scooty-to-reach-goa-concert-amid-heavy-traffic-video-goes-viral-8303789.html"
+  },
+  {
+   "l": 1,
+   "k": [
+    "செய்தி",
+    "News"
+   ],
+   "t": [
+    "From heatwaves to hope: four months that could shape India's 2027",
+    "From heatwaves to hope: four months that could shape India's 2027"
+   ],
+   "x": [
+    "முழுச் செய்தியை Oneindia தளத்தில் படிக்கலாம்.",
+    "Read the full story on Oneindia."
+   ],
+   "s": "Oneindia",
+   "u": "https://www.oneindia.com/featured/from-heatwaves-to-hope-four-months-that-could-shape-indias-2027-8303785.html"
   }
  ],
  "weather": [
@@ -122,60 +282,60 @@
    ],
    "days": [
     {
-     "d": "2026-12-27",
-     "c": "partly_cloudy",
-     "hi": 29,
-     "lo": 24,
-     "r": 10
-    },
-    {
-     "d": "2026-12-28",
-     "c": "partly_cloudy",
-     "hi": 29,
-     "lo": 25,
-     "r": 15
-    },
-    {
-     "d": "2026-12-29",
-     "c": "drizzle",
-     "hi": 28,
-     "lo": 25,
-     "r": 20
-    },
-    {
      "d": "2026-12-30",
      "c": "drizzle",
      "hi": 29,
-     "lo": 24,
-     "r": 35
+     "lo": 26,
+     "r": 61
     },
     {
      "d": "2026-12-31",
-     "c": "partly_cloudy",
+     "c": "cloudy",
      "hi": 29,
-     "lo": 24,
-     "r": 15
+     "lo": 25,
+     "r": 2
     },
     {
      "d": "2027-01-01",
      "c": "cloudy",
-     "hi": 29,
+     "hi": 28,
      "lo": 24,
-     "r": 10
+     "r": 0
     },
     {
      "d": "2027-01-02",
-     "c": "partly_cloudy",
+     "c": "cloudy",
      "hi": 29,
      "lo": 24,
-     "r": 5
+     "r": 0
     },
     {
      "d": "2027-01-03",
      "c": "cloudy",
      "hi": 29,
-     "lo": 23,
-     "r": 10
+     "lo": 25,
+     "r": 2
+    },
+    {
+     "d": "2027-01-04",
+     "c": "cloudy",
+     "hi": 30,
+     "lo": 25,
+     "r": 2
+    },
+    {
+     "d": "2027-01-05",
+     "c": "cloudy",
+     "hi": 30,
+     "lo": 24,
+     "r": 29
+    },
+    {
+     "d": "2027-01-06",
+     "c": "cloudy",
+     "hi": 30,
+     "lo": 24,
+     "r": 34
     }
    ]
   },
@@ -186,60 +346,60 @@
    ],
    "days": [
     {
-     "d": "2026-12-27",
-     "c": "clear",
-     "hi": 30,
-     "lo": 22,
-     "r": 10
-    },
-    {
-     "d": "2026-12-28",
-     "c": "clear",
-     "hi": 31,
-     "lo": 22,
-     "r": 0
-    },
-    {
-     "d": "2026-12-29",
-     "c": "rain",
-     "hi": 31,
-     "lo": 24,
-     "r": 20
-    },
-    {
      "d": "2026-12-30",
-     "c": "partly_cloudy",
+     "c": "drizzle",
      "hi": 31,
      "lo": 23,
-     "r": 15
+     "r": 24
     },
     {
      "d": "2026-12-31",
-     "c": "partly_cloudy",
+     "c": "cloudy",
      "hi": 31,
      "lo": 22,
-     "r": 15
+     "r": 21
     },
     {
      "d": "2027-01-01",
      "c": "cloudy",
      "hi": 30,
-     "lo": 22,
-     "r": 10
+     "lo": 21,
+     "r": 2
     },
     {
      "d": "2027-01-02",
-     "c": "partly_cloudy",
-     "hi": 31,
-     "lo": 21,
-     "r": 5
+     "c": "cloudy",
+     "hi": 30,
+     "lo": 20,
+     "r": 0
     },
     {
      "d": "2027-01-03",
-     "c": "partly_cloudy",
-     "hi": 30,
+     "c": "cloudy",
+     "hi": 29,
+     "lo": 20,
+     "r": 0
+    },
+    {
+     "d": "2027-01-04",
+     "c": "cloudy",
+     "hi": 31,
      "lo": 21,
-     "r": 10
+     "r": 2
+    },
+    {
+     "d": "2027-01-05",
+     "c": "drizzle",
+     "hi": 32,
+     "lo": 23,
+     "r": 57
+    },
+    {
+     "d": "2027-01-06",
+     "c": "drizzle",
+     "hi": 31,
+     "lo": 22,
+     "r": 70
     }
    ]
   },
@@ -250,60 +410,60 @@
    ],
    "days": [
     {
-     "d": "2026-12-27",
-     "c": "partly_cloudy",
-     "hi": 31,
-     "lo": 22,
-     "r": 10
-    },
-    {
-     "d": "2026-12-28",
-     "c": "rain",
-     "hi": 32,
-     "lo": 23,
-     "r": 35
-    },
-    {
-     "d": "2026-12-29",
-     "c": "rain",
-     "hi": 31,
-     "lo": 25,
-     "r": 55
-    },
-    {
      "d": "2026-12-30",
      "c": "drizzle",
      "hi": 32,
-     "lo": 24,
-     "r": 40
+     "lo": 25,
+     "r": 22
     },
     {
      "d": "2026-12-31",
-     "c": "partly_cloudy",
-     "hi": 31,
-     "lo": 23,
-     "r": 5
+     "c": "cloudy",
+     "hi": 32,
+     "lo": 24,
+     "r": 2
     },
     {
      "d": "2027-01-01",
      "c": "cloudy",
-     "hi": 32,
+     "hi": 31,
+     "lo": 23,
+     "r": 0
+    },
+    {
+     "d": "2027-01-02",
+     "c": "cloudy",
+     "hi": 31,
+     "lo": 22,
+     "r": 0
+    },
+    {
+     "d": "2027-01-03",
+     "c": "cloudy",
+     "hi": 31,
+     "lo": 23,
+     "r": 2
+    },
+    {
+     "d": "2027-01-04",
+     "c": "cloudy",
+     "hi": 31,
      "lo": 23,
      "r": 10
     },
     {
-     "d": "2027-01-02",
-     "c": "partly_cloudy",
-     "hi": 31,
-     "lo": 22,
-     "r": 10
+     "d": "2027-01-05",
+     "c": "drizzle",
+     "hi": 32,
+     "lo": 24,
+     "r": 56
     },
     {
-     "d": "2027-01-03",
-     "c": "partly_cloudy",
+     "d": "2027-01-06",
+     "c": "drizzle",
      "hi": 31,
-     "lo": 22,
-     "r": 10
+     "lo": 23,
+     "r": 78
     }
    ]
   },
@@ -314,60 +474,60 @@
    ],
    "days": [
     {
-     "d": "2026-12-27",
-     "c": "partly_cloudy",
-     "hi": 28,
-     "lo": 20,
-     "r": 10
-    },
-    {
-     "d": "2026-12-28",
-     "c": "cloudy",
-     "hi": 29,
-     "lo": 21,
-     "r": 15
-    },
-    {
-     "d": "2026-12-29",
-     "c": "drizzle",
-     "hi": 28,
-     "lo": 22,
-     "r": 35
-    },
-    {
      "d": "2026-12-30",
      "c": "drizzle",
-     "hi": 29,
-     "lo": 20,
-     "r": 20
+     "hi": 30,
+     "lo": 22,
+     "r": 37
     },
     {
      "d": "2026-12-31",
-     "c": "partly_cloudy",
-     "hi": 29,
-     "lo": 20,
-     "r": 15
+     "c": "cloudy",
+     "hi": 30,
+     "lo": 21,
+     "r": 0
     },
     {
      "d": "2027-01-01",
      "c": "cloudy",
      "hi": 29,
      "lo": 20,
-     "r": 10
+     "r": 0
     },
     {
      "d": "2027-01-02",
-     "c": "partly_cloudy",
-     "hi": 28,
-     "lo": 19,
-     "r": 10
+     "c": "cloudy",
+     "hi": 29,
+     "lo": 17,
+     "r": 0
     },
     {
      "d": "2027-01-03",
-     "c": "partly_cloudy",
+     "c": "cloudy",
      "hi": 28,
      "lo": 18,
-     "r": 15
+     "r": 2
+    },
+    {
+     "d": "2027-01-04",
+     "c": "cloudy",
+     "hi": 29,
+     "lo": 18,
+     "r": 2
+    },
+    {
+     "d": "2027-01-05",
+     "c": "cloudy",
+     "hi": 30,
+     "lo": 18,
+     "r": 24
+    },
+    {
+     "d": "2027-01-06",
+     "c": "drizzle",
+     "hi": 30,
+     "lo": 22,
+     "r": 51
     }
    ]
   }
